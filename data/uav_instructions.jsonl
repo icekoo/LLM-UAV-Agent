@@ -1,0 +1,50 @@
+{"instruction": "从指挥帐篷起飞，上升到5米高度待命", "output": "[{\"action\": \"move\", \"direction\": \"up\", \"distance\": 5.0}, {\"action\": \"hover\", \"duration\": 5}]"}
+{"instruction": "向右飞10米，避开左边的障碍物", "output": "[{\"action\": \"move\", \"direction\": \"right\", \"distance\": 10.0}]"}
+{"instruction": "开启相机，准备搜索废墟", "output": "[{\"action\": \"device\", \"component\": \"camera\", \"state\": \"on\"}]"}
+{"instruction": "升高10米，飞越中间的废墟", "output": "[{\"action\": \"move\", \"direction\": \"up\", \"distance\": 10.0}, {\"action\": \"move\", \"direction\": \"forward\", \"distance\": 15.0}, {\"action\": \"move\", \"direction\": \"right\", \"distance\": 15.0}]"}
+{"instruction": "降低高度，离地面2米悬停，查看地面情况", "output": "[{\"action\": \"move\", \"direction\": \"down\", \"distance\": 3.0}, {\"action\": \"hover\", \"duration\": 5}, {\"action\": \"device\", \"component\": \"camera\", \"state\": \"on\"}]"}
+{"instruction": "往左边那个高压线塔飞一点，去检查一下绝缘子，升高到30米", "output": "[{\"action\": \"move\", \"direction\": \"up\", \"distance\": 30.0}, {\"action\": \"move\", \"direction\": \"forward\", \"distance\": 20.0}]"}
+{"instruction": "危险！远离电塔，向右急转20米", "output": "[{\"action\": \"move\", \"direction\": \"right\", \"distance\": 20.0}]"}
+{"instruction": "去右上角的红色楼房", "output": "[{\"action\": \"move\", \"direction\": \"forward\", \"distance\": 30.0}, {\"action\": \"move\", \"direction\": \"right\", \"distance\": 30.0}]"}
+{"instruction": "到达受困楼房上方，降低高度准备投放物资", "output": "[{\"action\": \"move\", \"direction\": \"down\", \"distance\": 10.0}, {\"action\": \"hover\", \"duration\": 5}]"}
+{"instruction": "开启喊话器，告诉幸存者我们来了", "output": "[{\"action\": \"device\", \"component\": \"loudspeaker\", \"state\": \"on\"}]"}
+{"instruction": "原地旋转360度，扫描周围环境", "output": "[{\"action\": \"rotate\", \"angle\": 360}, {\"action\": \"device\", \"component\": \"camera\", \"state\": \"on\"}]"}
+{"instruction": "往回飞，回到蓝色帐篷", "output": "[{\"action\": \"move\", \"direction\": \"back\", \"distance\": 30.0}, {\"action\": \"move\", \"direction\": \"left\", \"distance\": 30.0}]"}
+{"instruction": "向左平移5米", "output": "[{\"action\": \"move\", \"direction\": \"left\", \"distance\": 5.0}]"}
+{"instruction": "关闭所有设备，准备降落", "output": "[{\"action\": \"device\", \"component\": \"camera\", \"state\": \"off\"}, {\"action\": \"device\", \"component\": \"lidar\", \"state\": \"off\"}, {\"action\": \"device\", \"component\": \"loudspeaker\", \"state\": \"off\"}, {\"action\": \"move\", \"direction\": \"down\", \"distance\": 10.0}]"}
+{"instruction": "任务开始：起飞15米，开启雷达", "output": "[{\"action\": \"move\", \"direction\": \"up\", \"distance\": 15.0}, {\"action\": \"device\", \"component\": \"lidar\", \"state\": \"on\"}]"}
+{"instruction": "去废墟上方看看，先飞到中心点", "output": "[{\"action\": \"move\", \"direction\": \"forward\", \"distance\": 15.0}, {\"action\": \"move\", \"direction\": \"right\", \"distance\": 15.0}, {\"action\": \"hover\", \"duration\": 10}]"}
+{"instruction": "废墟高度大概4米，保持安全高度，升高到8米通过", "output": "[{\"action\": \"move\", \"direction\": \"up\", \"distance\": 8.0}, {\"action\": \"move\", \"direction\": \"forward\", \"distance\": 10.0}]"}
+{"instruction": "往右转90度", "output": "[{\"action\": \"rotate\", \"angle\": 90}]"}
+{"instruction": "向后退一点，大概3米", "output": "[{\"action\": \"move\", \"direction\": \"back\", \"distance\": 3.0}]"}
+{"instruction": "发现幸存者，悬停20秒", "output": "[{\"action\": \"hover\", \"duration\": 20}]"}
+{"instruction": "把镜头拉近点，下降2米", "output": "[{\"action\": \"move\", \"direction\": \"down\", \"distance\": 2.0}]"}
+{"instruction": "不要靠近电塔，往反方向飞10米", "output": "[{\"action\": \"move\", \"direction\": \"right\", \"distance\": 10.0}]"}
+{"instruction": "直线飞向红楼，全速前进", "output": "[{\"action\": \"move\", \"direction\": \"forward\", \"distance\": 30.0}, {\"action\": \"move\", \"direction\": \"right\", \"distance\": 30.0}]"}
+{"instruction": "检查屋顶，开启热成像", "output": "[{\"action\": \"device\", \"component\": \"camera\", \"state\": \"on\"}]"}
+{"instruction": "顺时针旋转45度", "output": "[{\"action\": \"rotate\", \"angle\": 45}]"}
+{"instruction": "逆时针转个圈，180度", "output": "[{\"action\": \"rotate\", \"angle\": -180}]"}
+{"instruction": "返航，高度保持20米", "output": "[{\"action\": \"move\", \"direction\": \"up\", \"distance\": 20.0}, {\"action\": \"move\", \"direction\": \"back\", \"distance\": 15.0}, {\"action\": \"move\", \"direction\": \"left\", \"distance\": 15.0}]"}
+{"instruction": "稍微往上抬一点，避开树梢", "output": "[{\"action\": \"move\", \"direction\": \"up\", \"distance\": 2.0}]"}
+{"instruction": "向左飞10米，再向前飞10米", "output": "[{\"action\": \"move\", \"direction\": \"left\", \"distance\": 10.0}, {\"action\": \"move\", \"direction\": \"forward\", \"distance\": 10.0}]"}
+{"instruction": "降落在废墟旁边的空地上", "output": "[{\"action\": \"move\", \"direction\": \"forward\", \"distance\": 15.0}, {\"action\": \"move\", \"direction\": \"right\", \"distance\": 10.0}, {\"action\": \"move\", \"direction\": \"down\", \"distance\": 10.0}]"}
+{"instruction": "开启雷达建图模式，缓慢前进5米", "output": "[{\"action\": \"device\", \"component\": \"lidar\", \"state\": \"on\"}, {\"action\": \"move\", \"direction\": \"forward\", \"distance\": 5.0}]"}
+{"instruction": "去电塔顶端看看受损情况，注意高度要超过30米", "output": "[{\"action\": \"move\", \"direction\": \"up\", \"distance\": 35.0}, {\"action\": \"move\", \"direction\": \"forward\", \"distance\": 25.0}]"}
+{"instruction": "太高了，下降10米", "output": "[{\"action\": \"move\", \"direction\": \"down\", \"distance\": 10.0}]"}
+{"instruction": "往右平移，对准那个红色的房子", "output": "[{\"action\": \"move\", \"direction\": \"right\", \"distance\": 20.0}]"}
+{"instruction": "紧急悬停！", "output": "[{\"action\": \"hover\", \"duration\": 5}]"}
+{"instruction": "关闭喊话器，开启监听", "output": "[{\"action\": \"device\", \"component\": \"loudspeaker\", \"state\": \"off\"}]"}
+{"instruction": "绕着这个区域转一圈", "output": "[{\"action\": \"rotate\", \"angle\": 360}]"}
+{"instruction": "先升高5米，然后向左飞10米，最后降落", "output": "[{\"action\": \"move\", \"direction\": \"up\", \"distance\": 5.0}, {\"action\": \"move\", \"direction\": \"left\", \"distance\": 10.0}, {\"action\": \"move\", \"direction\": \"down\", \"distance\": 5.0}]"}
+{"instruction": "去帐篷上面盘旋等待指令", "output": "[{\"action\": \"move\", \"direction\": \"back\", \"distance\": 15.0}, {\"action\": \"move\", \"direction\": \"left\", \"distance\": 15.0}, {\"action\": \"hover\", \"duration\": 30}]"}
+{"instruction": "这里信号不好，上升10米寻找信号", "output": "[{\"action\": \"move\", \"direction\": \"up\", \"distance\": 10.0}]"}
+{"instruction": "往废墟后面绕过去", "output": "[{\"action\": \"move\", \"direction\": \"up\", \"distance\": 8.0}, {\"action\": \"move\", \"direction\": \"forward\", \"distance\": 20.0}, {\"action\": \"move\", \"direction\": \"right\", \"distance\": 20.0}]"}
+{"instruction": "向右转一点，大概30度", "output": "[{\"action\": \"rotate\", \"angle\": 30}]"}
+{"instruction": "把相机和雷达都打开，全功能搜索", "output": "[{\"action\": \"device\", \"component\": \"camera\", \"state\": \"on\"}, {\"action\": \"device\", \"component\": \"lidar\", \"state\": \"on\"}]"}
+{"instruction": "飞到受困楼房窗口位置，高度大概8米", "output": "[{\"action\": \"move\", \"direction\": \"up\", \"distance\": 8.0}, {\"action\": \"move\", \"direction\": \"forward\", \"distance\": 30.0}, {\"action\": \"move\", \"direction\": \"right\", \"distance\": 30.0}]"}
+{"instruction": "确认安全，落地", "output": "[{\"action\": \"move\", \"direction\": \"down\", \"distance\": 10.0}, {\"action\": \"device\", \"component\": \"camera\", \"state\": \"off\"}]"}
+{"instruction": "往前挪一点", "output": "[{\"action\": \"move\", \"direction\": \"forward\", \"distance\": 1.0}]"}
+{"instruction": "向后退5米，拍照", "output": "[{\"action\": \"move\", \"direction\": \"back\", \"distance\": 5.0}, {\"action\": \"device\", \"component\": \"camera\", \"state\": \"on\"}]"}
+{"instruction": "左边有障碍，往右飞", "output": "[{\"action\": \"move\", \"direction\": \"right\", \"distance\": 5.0}]"}
+{"instruction": "去指挥帐篷集合", "output": "[{\"action\": \"move\", \"direction\": \"back\", \"distance\": 30.0}, {\"action\": \"move\", \"direction\": \"left\", \"distance\": 30.0}, {\"action\": \"move\", \"direction\": \"down\", \"distance\": 5.0}]"}
+{"instruction": "自检动作：旋转一周，开关一次相机", "output": "[{\"action\": \"rotate\", \"angle\": 360}, {\"action\": \"device\", \"component\": \"camera\", \"state\": \"on\"}, {\"action\": \"device\", \"component\": \"camera\", \"state\": \"off\"}]"}
